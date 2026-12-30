@@ -32,6 +32,7 @@ public class GroguManager {
     private MetalBeadItem metalBeadItem;
     private CompanionMovement companionMovement;
     private GroguBehavior groguBehavior;
+    // private GreatPyreneesCombat greatPyreneesCombat; TODO Grogu combat
     private GroguChunkLoader groguChunkLoader;
     private GroguLoadedListener groguLoadedListener;
     private GroguDamageListener groguDamageListener;
@@ -57,6 +58,9 @@ public class GroguManager {
         ensureGroguExists();
 
         metalBeadItem = new MetalBeadItem(plugin);
+
+        // greatPyreneesCombat = new GreatPyreneesCombat(plugin, this);
+        // greatPyreneesCombat.start();
 
         groguBehavior = new GroguBehavior(plugin, playerManager, this, companionMovement);
         groguBehavior.start();
@@ -236,6 +240,7 @@ public class GroguManager {
      * Cleans up the Grogu behaviors and listeners.
      */
     public void cleanUp() {
+        // greatPyreneesCombat.stop();
         groguBehavior.stop();
         groguChunkLoader.stop();
 

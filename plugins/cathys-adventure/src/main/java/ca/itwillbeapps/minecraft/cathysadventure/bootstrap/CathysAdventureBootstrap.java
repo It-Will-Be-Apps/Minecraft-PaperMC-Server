@@ -17,16 +17,19 @@ public class CathysAdventureBootstrap implements PluginBootstrap {
     public static final String FEMALE_GP_ANGRY_TEXTURE = "cathys-adventure:entity/wolf/femalegp_angry";
     public static final String FEMALE_GP_TAMED_TEXTURE = "cathys-adventure:entity/wolf/femalegp_tame";
     public static final String FEMALE_GP_BABY_TEXTURE = "cathys-adventure:entity/wolf/femalegp_baby";
-    public static final String FEMALE_GP_BABY_ANGRY_TEXTURE = "cathys-adventure:entity/wolf/femalegp_baby_angry";
-    public static final String FEMALE_GP_BABY_TAMED_TEXTURE = "cathys-adventure:entity/wolf/femalegp_baby_tame";
+    public static final String FEMALE_GP_BABY_ANGRY_TEXTURE = "cathys-adventure:entity/wolf/femalegp_angry_baby";
+    public static final String FEMALE_GP_BABY_TAMED_TEXTURE = "cathys-adventure:entity/wolf/femalegp_tame_baby";
 
     public static final String MALE_GP_VARIANT = "cathys-adventure:malegp";
     public static final String MALE_GP_WILD_TEXTURE = "cathys-adventure:entity/wolf/malegp";
     public static final String MALE_GP_ANGRY_TEXTURE = "cathys-adventure:entity/wolf/malegp_angry";
     public static final String MALE_GP_TAMED_TEXTURE = "cathys-adventure:entity/wolf/malegp_tame";
     public static final String MALE_GP_BABY_TEXTURE = "cathys-adventure:entity/wolf/malegp_baby";
-    public static final String MALE_GP_BABY_ANGRY_TEXTURE = "cathys-adventure:entity/wolf/malegp_baby_angry";
-    public static final String MALE_GP_BABY_TAMED_TEXTURE = "cathys-adventure:entity/wolf/malegp_baby_tame";
+    public static final String MALE_GP_BABY_ANGRY_TEXTURE = "cathys-adventure:entity/wolf/malegp_angry_baby";
+    public static final String MALE_GP_BABY_TAMED_TEXTURE = "cathys-adventure:entity/wolf/malegp_tame_baby";
+
+    public static final String GROGU_VARIANT = "cathys-adventure:grogu";
+    public static final String GROGU_TEXTURE = "cathys-adventure:entity/allay/grogu";
 
     /**
      * Bootstraps the plugin and registers the new mob variants.
